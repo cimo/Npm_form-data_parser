@@ -78,7 +78,7 @@ export const api = (app: Express.Express): void => {
 ```
 ...
 
-import { Cfdp, CfdpModel } from "@cimo/form-data_parser/dist/src/Main";
+import { Cfdp, CfdpModel } from "@cimo/form-data_parser/dist/src/Main.js";
 
 execute = (request: Request, isFileExists: boolean, isDecode: boolean, pathValue: string): Promise<CfdpModel.Iinput[]> => {
     return new Promise((resolve, reject) => {
